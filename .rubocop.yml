@@ -1,0 +1,43 @@
+AllCops:
+  TargetRubyVersion: 3.0
+  NewCops: enable
+  SuggestExtensions: false
+
+Style/Documentation:
+  Enabled: false
+
+Style/StringLiterals:
+  EnforcedStyle: double_quotes
+
+Metrics/MethodLength:
+  Max: 40
+
+Metrics/AbcSize:
+  Max: 40
+
+Metrics/ClassLength:
+  Max: 200
+
+Metrics/BlockLength:
+  Exclude:
+    - "spec/**/*"
+    - "*.gemspec"
+
+Layout/LineLength:
+  Max: 120
+
+Lint/MissingSuper:
+  Enabled: false
+
+# Short, conventional names like `ui` are clearer than a forced 3-char minimum.
+Naming/MethodParameterName:
+  AllowedNames:
+    - ui
+    - id
+    - to
+    - by
+
+# Declaring development dependencies in the gemspec is a deliberate, common
+# choice for this gem so everything lives in one place.
+Gemspec/DevelopmentDependencies:
+  Enabled: false
